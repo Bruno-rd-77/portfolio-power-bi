@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Portfólio - Bruno Ribeiro Duarte v2"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "db0da291-0057-5861-a044-f90190c5982f"
+  }
+}
